@@ -1,4 +1,4 @@
-2. ## Process the experimental videos
+## Process the experimental videos
   
    a. Split the video into frames and extract them: `Frames_read.py`
    b. Identify the first point on the curve: `startpoint.py`, (can be done manually, just find the coordinates of the first point).
